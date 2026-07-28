@@ -34,10 +34,10 @@ class SideMenu extends StatelessWidget {
           ),
           ListTile(
             leading: const Icon(Icons.picture_as_pdf),
-            title: const Text('PDF Reader'),
-            selected: currentRoute == 'pdf',
+            title: const Text('Epub Reader'),
+            selected: currentRoute == 'epub',
             onTap: () {
-              onSelectRoute('pdf');
+              onSelectRoute('epub');
               Navigator.pop(context);
             },
           ),

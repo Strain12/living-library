@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'screens/sidemenu.dart';
 import 'screens/homescreen.dart';
+import 'screens/epubscreen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -58,9 +59,9 @@ class _AppHomeScaffoldState extends State<AppHomeScaffold> {
     String appBarTitle = 'Home';
 
     switch (_currentRoute) {
-      case 'pdf':
-        appBarTitle = 'PDF Viewer';
-        activeBody = const Center(child: Text('PDF Viewer Screen WIP'));
+      case 'epub':
+        appBarTitle = 'Epub Viewer';
+        activeBody = const EpubScreen();
         break;
       
       case 'Webnovels':
@@ -72,7 +73,7 @@ class _AppHomeScaffoldState extends State<AppHomeScaffold> {
       default:
         appBarTitle = 'Home';
         activeBody = HomeScreen(
-          onOpenPdfPressed: () => setState(() => _currentRoute = 'pdf'),
+          onOpenEpubPressed: () => setState(() => _currentRoute = 'epub'),
           onOpenChaptersPressed: () => setState(() => _currentRoute = 'Webnovels'),
         );
         break;

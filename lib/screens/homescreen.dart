@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatelessWidget {
-  final VoidCallback onOpenPdfPressed;
+  final VoidCallback onOpenEpubPressed;
   final VoidCallback onOpenChaptersPressed;
 
-  const HomeScreen({super.key, required this.onOpenPdfPressed, required this.onOpenChaptersPressed});
+  const HomeScreen({super.key, required this.onOpenEpubPressed, required this.onOpenChaptersPressed});
 
   @override
   Widget build(BuildContext context) {
@@ -32,9 +32,9 @@ class HomeScreen extends StatelessWidget {
           ),
           const SizedBox(height: 30),
           ElevatedButton.icon(
-            onPressed: onOpenPdfPressed,
+            onPressed: onOpenEpubPressed,
             icon: const Icon(Icons.picture_as_pdf),
-            label: const Text('Open PDF Viewer'),
+            label: const Text('Open Epub Viewer'),
             style: ElevatedButton.styleFrom(
               backgroundColor: const Color.fromARGB(255, 110, 154, 0),
               foregroundColor: Colors.white,
